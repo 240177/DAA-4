@@ -1,0 +1,7 @@
+Dataset,Nodes,Source,Algorithm,MaxDistance,PathLength,TimeMs,Operations
+small_dag.json,8,0,Shortest,6,3,0.0046,4
+small_dag.json,8,0,Longest,8,2,0.0022,4
+medium_sparse.json,15,0,Shortest,10,2,0.0013,1
+medium_sparse.json,15,0,Longest,10,2,0.0027,1
+large_dag.json,50,0,Shortest,25,5,0.0052,20
+large_dag.json,50,0,Longest,25,5,0.0050,20

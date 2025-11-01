@@ -1,0 +1,11 @@
+Dataset,Nodes,Edges,NumSCCs,LargestSCC,TimeMs,Operations
+tasks (1).json,8,7,6,3,0.0169,15
+small_cyclic.json,7,9,5,2,0.0054,16
+small_dag.json,8,10,8,1,0.0047,18
+small_mixed.json,10,14,7,3,0.0070,24
+medium_sparse.json,15,18,15,1,0.0074,33
+medium_dense.json,12,35,2,11,0.0086,47
+medium_multi_scc.json,20,28,19,2,0.0100,48
+large_sparse.json,30,40,19,11,0.0139,70
+large_dense.json,25,90,3,23,0.0169,115
+large_dag.json,50,80,50,1,0.0228,130

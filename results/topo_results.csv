@@ -1,0 +1,11 @@
+Dataset,Nodes,CondensationNodes,Success,TimeMs,Operations
+tasks (1).json,8,6,true,0.0078,10
+small_cyclic.json,7,5,true,0.0032,10
+small_dag.json,8,8,true,0.0043,18
+small_mixed.json,10,7,true,0.0039,15
+medium_sparse.json,15,15,true,0.0075,33
+medium_dense.json,12,2,true,0.0020,3
+medium_multi_scc.json,20,19,true,0.0145,45
+large_sparse.json,30,19,true,0.0095,42
+large_dense.json,25,3,true,0.0020,5
+large_dag.json,50,50,true,0.0239,130
