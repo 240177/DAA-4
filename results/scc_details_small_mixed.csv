@@ -1,0 +1,8 @@
+Dataset,ComponentID,Size,Nodes
+small_mixed.json,0,1,"7"
+small_mixed.json,1,1,"5"
+small_mixed.json,2,1,"4"
+small_mixed.json,3,3,"8, 2, 0"
+small_mixed.json,4,1,"1"
+small_mixed.json,5,2,"9, 3"
+small_mixed.json,6,1,"6"
